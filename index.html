@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Mio Extension — Batch Downloader for Suno (Backup page)</title>
+<meta name="description" content="Batch Downloader for Suno by Mio Extension: batch-create and download WAV/MP3 tracks on Suno. Official backup page."/>
+<style>
+:root{--bg:#eef4f0;--card:#ffffff;--text:#1c2420;--muted:#5a6b62;--accent:#0b6e4f;--accent2:#12a37a;--line:#dce7df;--head1:#0e2a21;--head2:#14532d}
+@media (prefers-color-scheme:dark){:root{--bg:#121c19;--card:#1a2622;--text:#e8f0ec;--muted:#9db3a8;--accent:#3ecf9b;--accent2:#2bb98a;--line:#2a3a33;--head1:#0a1f18;--head2:#0f3d27}}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.65;font-size:17px}
+.top{background:linear-gradient(135deg,var(--head1),var(--head2));color:#eafff5;padding:34px 16px 28px;text-align:center}
+.top .brand{font-weight:800;letter-spacing:.06em;font-size:15px;text-transform:uppercase;color:#9fe8c8}
+.top h1{margin:10px 0 6px;font-size:32px;line-height:1.2}
+.top .sub{color:#cdeede;font-size:16px;margin:0 auto;max-width:640px}
+.wrap{max-width:920px;margin:0 auto;padding:22px 16px 56px}
+.lang{display:flex;gap:10px;justify-content:center;margin:0 0 18px}
+.lang button{background:var(--card);border:1px solid var(--line);color:var(--accent);font-weight:700;padding:8px 18px;border-radius:999px;font-size:16px;cursor:pointer}
+.lang button.on{background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.lang button.on{color:#06251a}}
+.note{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent2);border-radius:12px;padding:14px 18px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 24px 12px;box-shadow:0 8px 24px rgba(10,40,28,.08);margin:0 0 20px}
+.card h2{margin:6px 0 12px;padding-left:12px;border-left:5px solid var(--accent);font-size:23px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:14px 0 18px}
+.plan{border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.plan .name{font-weight:800;font-size:17px}
+.plan .usd{font-size:26px;font-weight:800;color:var(--accent);margin:6px 0 2px}
+.plan .vnd{color:var(--muted);font-size:15px}
+.plan .desc{font-size:15px;margin:8px 0 12px}
+.buy{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:10px}
+@media (prefers-color-scheme:dark){.buy{color:#06251a}}
+ol.steps{padding-left:22px}
+ol.steps li{margin:8px 0}
+a{color:var(--accent)}
+.foot{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
+[data-lang]{display:none}
+[data-lang].show{display:block}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="brand">Mio Extension</div>
+<h1>Batch Downloader for Suno</h1>
+<p class="sub" data-lang="en">Batch-create and download WAV/MP3 tracks on Suno — save 100+ hours every month. 10 free trial runs included.</p>
+<p class="sub" data-lang="vi">Tạo và tải WAV/MP3 hàng loạt trên Suno — tiết kiệm 100+ giờ mỗi tháng. Có sẵn 10 lượt chạy thử miễn phí.</p>
+</header>
+<main class="wrap">
+<nav class="lang">
+<button id="btnEn" onclick="setLang('en')">English</button>
+<button id="btnVi" onclick="setLang('vi')">Tiếng Việt</button>
+</nav>
+
+<div class="note" data-lang="en"><strong>Official backup page.</strong> Our main shop is <a href="https://mio-extension.blogspot.com/">mio-extension.blogspot.com</a> — checkout, order lookup and downloads happen there. If the main shop is unreachable, contact us via Fanpage or Telegram below and we will help you buy and activate manually.</div>
+<div class="note" data-lang="vi"><strong>Trang dự phòng chính thức.</strong> Shop chính của chúng tôi là <a href="https://mio-extension.blogspot.com/">mio-extension.blogspot.com</a> — thanh toán, tra cứu đơn và tải file diễn ra ở đó. Nếu shop chính không vào được, hãy liên hệ Fanpage hoặc Telegram bên dưới, chúng tôi hỗ trợ mua và kích hoạt thủ công.</div>
+
+<section class="card">
+<h2 data-lang="en">Plans</h2>
+<h2 data-lang="vi">Bảng gói</h2>
+<div class="grid">
+<div class="plan"><div class="name">Test</div><div class="usd">$2.99</div><div class="vnd">10.000đ</div><p class="desc" data-lang="en">1 day · 1–2 Chrome profiles · full features</p><p class="desc" data-lang="vi">1 ngày · 1–2 Chrome Profiles · full tính năng</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
+<div class="plan"><div class="name">Personal</div><div class="usd">$6.99</div><div class="vnd">119.000đ</div><p class="desc" data-lang="en">1 month · 1–2 Chrome profiles</p><p class="desc" data-lang="vi">1 tháng · 1–2 Chrome Profiles</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
+<div class="plan"><div class="name">Studio</div><div class="usd">$12.99</div><div class="vnd">229.000đ</div><p class="desc" data-lang="en">1 month · 5 Chrome profiles</p><p class="desc" data-lang="vi">1 tháng · 5 Chrome Profiles</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
+<div class="plan"><div class="name">Studio 3 Months</div><div class="usd">$29.99</div><div class="vnd">580.000đ</div><p class="desc" data-lang="en">90 days · 5 Chrome profiles</p><p class="desc" data-lang="vi">90 ngày · 5 Chrome Profiles</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
+</div>
+<p data-lang="en">Vietnam: pay by VietQR bank transfer, key emailed automatically in ~30 seconds. International: PayPal wallet or card on the main shop. Prices include all fees.</p>
+<p data-lang="vi">Việt Nam: chuyển khoản VietQR, key tự gửi email sau khoảng 30 giây. Quốc tế: ví PayPal hoặc thẻ trên shop chính. Giá đã gồm mọi phí.</p>
+</section>
+
+<section class="card">
+<h2 data-lang="en">Install in 1 minute</h2>
+<h2 data-lang="vi">Cài đặt trong 1 phút</h2>
+<ol class="steps" data-lang="en">
+<li>After payment, the installer (.zip) and your license key (MIO-...) arrive by email. Unzip to a folder.</li>
+<li>Open <strong>chrome://extensions</strong>, turn on Developer mode (top right).</li>
+<li>Click <strong>Load unpacked</strong>, choose the unzipped folder, pin the Mio icon, paste your key and activate.</li>
+</ol>
+<ol class="steps" data-lang="vi">
+<li>Sau khi thanh toán, bộ cài (.zip) và License Key (MIO-...) được gửi qua email. Giải nén ra thư mục riêng.</li>
+<li>Mở <strong>chrome://extensions</strong>, bật Chế độ nhà phát triển (góc phải trên).</li>
+<li>Bấm <strong>Tải tiện ích đã giải nén</strong>, chọn thư mục vừa giải nén, ghim biểu tượng Mio, dán key và kích hoạt.</li>
+</ol>
+</section>
+
+<section class="card">
+<h2 data-lang="en">Support &amp; policies</h2>
+<h2 data-lang="vi">Hỗ trợ &amp; chính sách</h2>
+<p data-lang="en">Fanpage: <a href="https://www.facebook.com/profile.php?id=61595002043602">Mio Extension on Facebook</a> · Telegram: <a href="https://t.me/Diosmmo">t.me/Diosmmo</a> · Email: <a href="mailto:diosmono522@gmail.com">diosmono522@gmail.com</a></p>
+<p data-lang="vi">Fanpage: <a href="https://www.facebook.com/profile.php?id=61595002043602">Mio Extension trên Facebook</a> · Telegram: <a href="https://t.me/Diosmmo">t.me/Diosmmo</a> · Email: <a href="mailto:diosmono522@gmail.com">diosmono522@gmail.com</a></p>
+<p><a href="https://diosmono555.github.io/mio-privacy/">Privacy Policy</a> · <a href="https://diosmono555.github.io/mio-privacy/refund.html">Refund Policy</a> · <a href="https://mio-extension.blogspot.com/">Main shop</a></p>
+</section>
+
+<p class="foot">Batch Downloader for Suno · Independent tool — not affiliated with Suno, Inc. · Mio Extension backup page</p>
+</main>
+<script>
+function setLang(l){
+  document.querySelectorAll('[data-lang]').forEach(function(el){ el.classList.toggle('show', el.getAttribute('data-lang')===l); });
+  document.getElementById('btnEn').classList.toggle('on', l==='en');
+  document.getElementById('btnVi').classList.toggle('on', l==='vi');
+  document.documentElement.lang = l;
+}
+setLang((navigator.language||'en').toLowerCase().indexOf('vi')===0 ? 'vi' : 'en');
+</script>
+</body>
+</html>
