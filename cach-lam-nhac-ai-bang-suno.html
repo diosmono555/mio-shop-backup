@@ -25,6 +25,21 @@ a{color:var(--accent)}h1{font-size:28px;line-height:1.3;margin:8px 0 4px}h2{font
 table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid var(--border);padding:8px 10px;text-align:left}
 ul,ol{padding-left:20px}li{margin:6px 0}
 footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid var(--border);padding-top:16px}
+
+/* Mio illustrations */
+:root{--mio-teal:#0d7a6f;--mio-teal-2:#14b8a6;--mio-amber:#f59e0b;--illo-bg:#fff7e8;--illo-card:#ffffff;--illo-ink:#1d1a16;--illo-muted:#6b6257;--illo-line:#ead9bd;--illo-soft:#e6f4f1}
+@media (prefers-color-scheme:dark){:root{--illo-bg:#121c19;--illo-card:#1b2a26;--illo-ink:#fdf6ec;--illo-muted:#c9b8a3;--illo-line:#2f463f;--illo-soft:#17332d}}
+.illo-wrap{margin:24px auto 10px;max-width:720px}
+.illo{width:100%;max-width:100%;height:auto;display:block}
+.illo text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.il-bg{fill:var(--illo-bg)}.il-panel{fill:var(--illo-card);stroke:var(--illo-line);stroke-width:1.5}
+.il-soft{fill:var(--illo-soft)}.il-teal{fill:var(--mio-teal)}.il-teal2{fill:var(--mio-teal-2)}.il-amber{fill:var(--mio-amber)}
+.il-ink{fill:var(--illo-ink)}.il-muted{fill:var(--illo-muted)}.il-line{stroke:var(--illo-line);stroke-width:1.5;fill:none}
+.il-h{font-size:21px;font-weight:800;fill:var(--illo-ink)}.il-b{font-size:15px;font-weight:700;fill:var(--illo-ink)}
+.il-s{font-size:13.5px;fill:var(--illo-muted)}.il-w{font-size:13px;font-weight:800;fill:#fff}
+.guide-icon{width:46px;height:46px;border-radius:12px;background:var(--illo-soft);border:1px solid var(--illo-line);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.guide-icon svg{width:30px;height:30px;display:block}
+
 </style>
 </head>
 <body>
@@ -32,6 +47,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
 <p class="note"><a href="./">← Batch Downloader for Suno</a> · <a href="blog-batch-downloader-suno.html">Blog</a></p>
 <h1>Cách làm nhạc AI bằng Suno từ A–Z cho người mới (2026)</h1>
 <p class="sub">Lộ trình cho người mới: đăng ký, viết prompt, tạo bài, chọn bản tốt nhất và tải về máy — kèm những sai lầm cần tránh.</p>
+<figure class="illo-wrap"><svg class="illo" viewBox="0 0 640 360" role="img" aria-labelledby="b4-illo-t b4-illo-d" xmlns="http://www.w3.org/2000/svg"><title id="b4-illo-t">Cách làm nhạc AI bằng Suno từ A đến Z: prompt, phong cách, tạo bài, chọn bản, tải về</title><desc id="b4-illo-d">Minh họa quy trình làm nhạc AI bằng Suno gồm năm bước: viết prompt, chọn phong cách, tạo bài, chọn bản tốt nhất và tải bài về máy.</desc><rect width="640" height="360" rx="22" class="il-bg"/><circle cx="70" cy="320" r="60" class="il-amber" opacity="0.10"/><path d="M70 180 H570" class="il-line" stroke-width="3"/><circle cx="70" cy="180" r="42" class="il-panel"/><circle cx="70" cy="180" r="42" fill="none" stroke="var(--mio-teal)" stroke-width="2.5"/><g transform="translate(34,144)"><path d="M28 20 h20 M28 28 h14" stroke="var(--mio-teal)" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="70" y="252" text-anchor="middle" class="il-b">Prompt</text><circle cx="195" cy="180" r="42" class="il-panel"/><circle cx="195" cy="180" r="42" fill="none" stroke="var(--mio-teal)" stroke-width="2.5"/><g transform="translate(159,144)"><path d="M24 18 v14 M34 18 v14 M44 18 v14" stroke="var(--mio-teal)" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="195" y="252" text-anchor="middle" class="il-b">Style</text><circle cx="320" cy="180" r="42" class="il-panel"/><circle cx="320" cy="180" r="42" fill="none" stroke="var(--mio-teal)" stroke-width="2.5"/><g transform="translate(284,144)"><path d="M30 16 l16 10 -16 10 z" stroke="var(--mio-teal)" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="320" y="252" text-anchor="middle" class="il-b">Create</text><circle cx="445" cy="180" r="42" class="il-panel"/><circle cx="445" cy="180" r="42" fill="none" stroke="var(--mio-teal)" stroke-width="2.5"/><g transform="translate(409,144)"><path d="M36 14 l4 8 9 1 -6.5 6 1.8 9 -8.3-4.6 -8.3 4.6 1.8-9 -6.5-6 9-1 z" stroke="var(--mio-teal)" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="445" y="252" text-anchor="middle" class="il-b">Choose</text><circle cx="570" cy="180" r="42" class="il-panel"/><circle cx="570" cy="180" r="42" fill="none" stroke="var(--mio-teal)" stroke-width="2.5"/><g transform="translate(534,144)"><path d="M36 16 v18 M27 26 l9 9 9-9" stroke="var(--mio-teal)" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="570" y="252" text-anchor="middle" class="il-b">Download</text><text x="320" y="96" text-anchor="middle" class="il-h">Từ ý tưởng đến bài hát hoàn chỉnh</text><text x="320" y="306" text-anchor="middle" class="il-s">Prompt → phong cách → tạo bài → chọn bản tốt nhất → tải về máy</text></svg></figure>
 <h2>Đăng ký và chọn gói (Free vs trả phí: khác nhau ở quyền thương mại)</h2>
 <p>Tạo tài khoản tại suno.com và bắt đầu với gói Free để học cách dùng. Điểm khác biệt quan trọng nhất: <strong>chỉ gói trả phí (Pro/Premier) mới có quyền thương mại</strong> — tức quyền phát hành và kiếm tiền từ bài hát. Gói Free cũng giới hạn 7 lượt tải trọn đời và không có WAV. Nếu xác định làm nhạc nghiêm túc, hãy nâng cấp trước khi tạo loạt bài định phát hành.</p>
 <h2>Viết prompt phong cách và lời</h2>
