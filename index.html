@@ -1,107 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Mio Extension — Batch Downloader for Suno (Backup page)</title>
-<meta name="description" content="Batch Downloader for Suno by Mio Extension: batch-create and download WAV/MP3 tracks on Suno. Official backup page."/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batch Downloader for Suno — Bulk Download & Batch Create AI Music</title>
+<meta name="description" content="Download your Suno songs in bulk (MP3/WAV) and queue batch creations with live status per song. Works with your own Suno account. Free 10-run trial.">
 <style>
-:root{--bg:#eef4f0;--card:#ffffff;--text:#1c2420;--muted:#5a6b62;--accent:#0b6e4f;--accent2:#12a37a;--line:#dce7df;--head1:#0e2a21;--head2:#14532d}
-@media (prefers-color-scheme:dark){:root{--bg:#121c19;--card:#1a2622;--text:#e8f0ec;--muted:#9db3a8;--accent:#3ecf9b;--accent2:#2bb98a;--line:#2a3a33;--head1:#0a1f18;--head2:#0f3d27}}
-*{box-sizing:border-box}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.65;font-size:17px}
-.top{background:linear-gradient(135deg,var(--head1),var(--head2));color:#eafff5;padding:34px 16px 28px;text-align:center}
-.top .brand{font-weight:800;letter-spacing:.06em;font-size:15px;text-transform:uppercase;color:#9fe8c8}
-.top h1{margin:10px 0 6px;font-size:32px;line-height:1.2}
-.top .sub{color:#cdeede;font-size:16px;margin:0 auto;max-width:640px}
-.wrap{max-width:920px;margin:0 auto;padding:22px 16px 56px}
-.lang{display:flex;gap:10px;justify-content:center;margin:0 0 18px}
-.lang button{background:var(--card);border:1px solid var(--line);color:var(--accent);font-weight:700;padding:8px 18px;border-radius:999px;font-size:16px;cursor:pointer}
-.lang button.on{background:var(--accent);color:#fff}
-@media (prefers-color-scheme:dark){.lang button.on{color:#06251a}}
-.note{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent2);border-radius:12px;padding:14px 18px;margin:0 0 20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 24px 12px;box-shadow:0 8px 24px rgba(10,40,28,.08);margin:0 0 20px}
-.card h2{margin:6px 0 12px;padding-left:12px;border-left:5px solid var(--accent);font-size:23px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:14px 0 18px}
-.plan{border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
-.plan .name{font-weight:800;font-size:17px}
-.plan .usd{font-size:26px;font-weight:800;color:var(--accent);margin:6px 0 2px}
-.plan .vnd{color:var(--muted);font-size:15px}
-.plan .desc{font-size:15px;margin:8px 0 12px}
-.buy{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:10px}
-@media (prefers-color-scheme:dark){.buy{color:#06251a}}
-ol.steps{padding-left:22px}
-ol.steps li{margin:8px 0}
+:root{--bg:#f7faf9;--surface:#ffffff;--text:#14201b;--muted:#5a6b63;--accent:#0f766e;--accent2:#14b8a6;--border:#e2eae6;--shadow:0 10px 30px rgba(15,118,110,.10)}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1714;--surface:#16211d;--text:#e9f2ee;--muted:#9db3a8;--accent:#2dd4bf;--accent2:#5eead4;--border:#24352f;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px}
 a{color:var(--accent)}
-.foot{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
-[data-lang]{display:none}
-[data-lang].show{display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:800;font-size:19px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav .links a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
+nav .links a:hover{color:var(--accent)}
+.hero{text-align:center;padding:56px 0 40px;background:radial-gradient(720px 320px at 50% -60px,rgba(20,184,166,.22),transparent 70%)}
+.badge{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13.5px;color:var(--muted);font-weight:600}
+h1{font-size:clamp(30px,5.4vw,48px);line-height:1.15;margin:18px auto 12px;max-width:780px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{color:var(--muted);font-size:18px;max-width:640px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 26px;border-radius:12px;font-weight:700;margin:6px;min-height:48px;box-shadow:var(--shadow)}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent);box-shadow:none}
+.trust{color:var(--muted);font-size:14px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:34px 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.icon{width:42px;height:42px;border-radius:11px;background:rgba(20,184,166,.14);display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:12px}
+h2{font-size:27px;text-align:center;margin:48px 0 8px}
+.sub{text-align:center;color:var(--muted);margin:0 auto 8px;max-width:620px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center}
+.step .n{width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.step p{color:var(--muted);font-size:15px;margin:0}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}
+.plan{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center}
+.plan.hot{border:2px solid var(--accent)}
+.plan .price{font-size:30px;font-weight:800;margin:8px 0 2px}
+.plan .per{color:var(--muted);font-size:14px}
+.plan ul{list-style:none;padding:0;margin:14px 0;color:var(--muted);font-size:15px}
+.plan li{margin:6px 0}
+.faq{max-width:760px;margin:26px auto}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin:10px 0 4px}
+.cta{text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:36px 22px;margin:44px 0;box-shadow:var(--shadow)}
+footer{border-top:1px solid var(--border);padding:26px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+footer a{margin:0 8px}
+.vi{background:var(--surface);border:1px dashed var(--border);border-radius:14px;padding:16px 20px;color:var(--muted);font-size:15px;max-width:760px;margin:20px auto}
 </style>
 </head>
 <body>
-<header class="top">
-<div class="brand">Mio Extension</div>
-<h1>Batch Downloader for Suno</h1>
-<p class="sub" data-lang="en">Batch-create and download WAV/MP3 tracks on Suno — save 100+ hours every month. 10 free trial runs included.</p>
-<p class="sub" data-lang="vi">Tạo và tải WAV/MP3 hàng loạt trên Suno — tiết kiệm 100+ giờ mỗi tháng. Có sẵn 10 lượt chạy thử miễn phí.</p>
-</header>
-<main class="wrap">
-<nav class="lang">
-<button id="btnEn" onclick="setLang('en')">English</button>
-<button id="btnVi" onclick="setLang('vi')">Tiếng Việt</button>
+<div class="wrap">
+<nav>
+<a class="logo" href="./">Batch<span>Downloader</span> for Suno</a>
+<div class="links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="blog.html">Blog</a><a href="https://mio-extension.blogspot.com/">Shop</a></div>
 </nav>
 
-<div class="note" data-lang="en"><strong>Official backup page.</strong> Our main shop is <a href="https://mio-extension.blogspot.com/">mio-extension.blogspot.com</a> — checkout, order lookup and downloads happen there. If the main shop is unreachable, contact us via Fanpage or Telegram below and we will help you buy and activate manually.</div>
-<div class="note" data-lang="vi"><strong>Trang dự phòng chính thức.</strong> Shop chính của chúng tôi là <a href="https://mio-extension.blogspot.com/">mio-extension.blogspot.com</a> — thanh toán, tra cứu đơn và tải file diễn ra ở đó. Nếu shop chính không vào được, hãy liên hệ Fanpage hoặc Telegram bên dưới, chúng tôi hỗ trợ mua và kích hoạt thủ công.</div>
+<section class="hero">
+<span class="badge">Chrome · Edge · Brave · Firefox</span>
+<h1>Download your Suno songs in bulk. <em>Create in batches.</em></h1>
+<p class="lead">Stop clicking one song at a time. Batch Downloader for Suno exports your own tracks as MP3 or WAV and queues batch creations — with live status for every song.</p>
+<a class="btn" href="https://mio-extension.blogspot.com/">Get your license key</a>
+<a class="btn ghost" href="blog.html">Read the guide</a>
+<p class="trust">10 free trial runs · No key required to try · Works with your own Suno account & credits</p>
+</section>
 
-<section class="card">
-<h2 data-lang="en">Plans</h2>
-<h2 data-lang="vi">Bảng gói</h2>
-<div class="grid">
-<div class="plan"><div class="name">Test</div><div class="usd">$2.99</div><div class="vnd">10.000đ</div><p class="desc" data-lang="en">1 day · 1–2 Chrome profiles · full features</p><p class="desc" data-lang="vi">1 ngày · 1–2 Chrome Profiles · full tính năng</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
-<div class="plan"><div class="name">Personal</div><div class="usd">$6.99</div><div class="vnd">119.000đ</div><p class="desc" data-lang="en">1 month · 1–2 Chrome profiles</p><p class="desc" data-lang="vi">1 tháng · 1–2 Chrome Profiles</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
-<div class="plan"><div class="name">Studio</div><div class="usd">$12.99</div><div class="vnd">229.000đ</div><p class="desc" data-lang="en">1 month · 5 Chrome profiles</p><p class="desc" data-lang="vi">1 tháng · 5 Chrome Profiles</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
-<div class="plan"><div class="name">Studio 3 Months</div><div class="usd">$29.99</div><div class="vnd">580.000đ</div><p class="desc" data-lang="en">90 days · 5 Chrome profiles</p><p class="desc" data-lang="vi">90 ngày · 5 Chrome Profiles</p><a class="buy" href="https://mio-extension.blogspot.com/">Buy / Mua</a></div>
+<div class="grid" id="features">
+<div class="card"><div class="icon">⬇️</div><h3>Bulk download</h3><p>Select your tracks and export MP3 or WAV together, with clean automatic file names — no more one-by-one clicking.</p></div>
+<div class="card"><div class="icon">🎼</div><h3>Batch creation queue</h3><p>Line up your prompts and let the extension create them in order, so a whole album session runs itself.</p></div>
+<div class="card"><div class="icon">📡</div><h3>Live status per song</h3><p>Creating, done, or failed — every song reports its own state. Nothing slips through unnoticed.</p></div>
+<div class="card"><div class="icon">🔐</div><h3>Your account, your songs</h3><p>Runs in your browser with your own Suno sign-in and credits. Your password never leaves Suno.</p></div>
 </div>
-<p data-lang="en">Vietnam: pay by VietQR bank transfer, key emailed automatically in ~30 seconds. International: PayPal wallet or card on the main shop. Prices include all fees.</p>
-<p data-lang="vi">Việt Nam: chuyển khoản VietQR, key tự gửi email sau khoảng 30 giây. Quốc tế: ví PayPal hoặc thẻ trên shop chính. Giá đã gồm mọi phí.</p>
+
+<h2>How it works</h2>
+<p class="sub">From install to a finished batch in three steps.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><strong>Install the extension</strong><p>Add it to Chrome, Edge, Brave or Firefox from your browser's store.</p></div>
+<div class="step"><div class="n">2</div><strong>Open Suno & sign in</strong><p>The panel appears on suno.com, connected to your own library.</p></div>
+<div class="step"><div class="n">3</div><strong>Queue & press start</strong><p>Pick songs to download or prompts to create — then watch each one finish.</p></div>
+</div>
+
+<h2 id="pricing">Simple pricing</h2>
+<p class="sub">Start free. Pay only when batch work becomes your daily workflow.</p>
+<div class="pricing">
+<div class="plan"><strong>Free trial</strong><div class="price">$0</div><div class="per">10 runs included</div><ul><li>Full batch workflow</li><li>No key required</li><li>MP3 & WAV export</li></ul><a class="btn ghost" href="https://mio-extension.blogspot.com/">Start free</a></div>
+<div class="plan hot"><strong>Personal</strong><div class="price">$6.99</div><div class="per">per month</div><ul><li>Unlimited batch runs</li><li>1 browser profile</li><li>Live status & queue</li></ul><a class="btn" href="https://mio-extension.blogspot.com/">Buy Personal</a></div>
+<div class="plan"><strong>Studio</strong><div class="price">$12.99</div><div class="per">per month</div><ul><li>Everything in Personal</li><li>Up to 5 browser profiles</li><li>Built for heavy creators</li></ul><a class="btn ghost" href="https://mio-extension.blogspot.com/">Buy Studio</a></div>
+</div>
+<p class="sub">PayPal worldwide · VietQR / bank transfer in Vietnam · Key activates automatically after payment</p>
+
+<h2>Questions</h2>
+<div class="faq">
+<details><summary>Does it work with my own Suno account?</summary><p>Yes. The extension runs in your browser, signed in as you, using your own credits. It downloads and creates only your songs.</p></details>
+<details><summary>What formats can I download?</summary><p>MP3 and WAV, with automatic file naming so large libraries stay organized.</p></details>
+<details><summary>How does the free trial work?</summary><p>Every install includes 10 trial runs with the full workflow — no key and no card required.</p></details>
+<details><summary>How do I get my key after paying?</summary><p>Payment is confirmed automatically and your key is emailed to you right away. Paste it into the extension panel to activate.</p></details>
+</div>
+
+<div class="vi"><strong>Tiếng Việt:</strong> Batch Downloader for Suno giúp bạn tải hàng loạt bài hát của chính mình trên Suno (MP3/WAV) và xếp hàng tạo bài theo lô, có trạng thái từng bài. Dùng tài khoản và credit của chính bạn, dùng thử 10 lượt miễn phí. Mua key bằng VietQR/chuyển khoản tại shop chính thức.</div>
+
+<section class="cta">
+<h2 style="margin-top:0">Make music. Skip the clicking.</h2>
+<p class="sub">Join creators who batch their Suno workflow instead of babysitting it.</p>
+<a class="btn" href="https://mio-extension.blogspot.com/">Get started free</a>
 </section>
 
-<section class="card">
-<h2 data-lang="en">Install in 1 minute</h2>
-<h2 data-lang="vi">Cài đặt trong 1 phút</h2>
-<ol class="steps" data-lang="en">
-<li>After payment, the installer (.zip) and your license key (MIO-...) arrive by email. Unzip to a folder.</li>
-<li>Open <strong>chrome://extensions</strong>, turn on Developer mode (top right).</li>
-<li>Click <strong>Load unpacked</strong>, choose the unzipped folder, pin the Mio icon, paste your key and activate.</li>
-</ol>
-<ol class="steps" data-lang="vi">
-<li>Sau khi thanh toán, bộ cài (.zip) và License Key (MIO-...) được gửi qua email. Giải nén ra thư mục riêng.</li>
-<li>Mở <strong>chrome://extensions</strong>, bật Chế độ nhà phát triển (góc phải trên).</li>
-<li>Bấm <strong>Tải tiện ích đã giải nén</strong>, chọn thư mục vừa giải nén, ghim biểu tượng Mio, dán key và kích hoạt.</li>
-</ol>
-</section>
-
-<section class="card">
-<h2 data-lang="en">Support &amp; policies</h2>
-<h2 data-lang="vi">Hỗ trợ &amp; chính sách</h2>
-<p data-lang="en">Fanpage: <a href="https://www.facebook.com/profile.php?id=61595002043602">Mio Extension on Facebook</a> · Telegram: <a href="https://t.me/Diosmmo">t.me/Diosmmo</a> · Email: <a href="mailto:diosmono522@gmail.com">diosmono522@gmail.com</a></p>
-<p data-lang="vi">Fanpage: <a href="https://www.facebook.com/profile.php?id=61595002043602">Mio Extension trên Facebook</a> · Telegram: <a href="https://t.me/Diosmmo">t.me/Diosmmo</a> · Email: <a href="mailto:diosmono522@gmail.com">diosmono522@gmail.com</a></p>
-<p><a href="https://diosmono555.github.io/mio-privacy/">Privacy Policy</a> · <a href="https://diosmono555.github.io/mio-privacy/refund.html">Refund Policy</a> · <a href="https://mio-extension.blogspot.com/">Main shop</a></p>
-</section>
-
-<p class="foot">Batch Downloader for Suno · Independent tool — not affiliated with Suno, Inc. · Mio Extension backup page</p>
-</main>
-<script>
-function setLang(l){
-  document.querySelectorAll('[data-lang]').forEach(function(el){ el.classList.toggle('show', el.getAttribute('data-lang')===l); });
-  document.getElementById('btnEn').classList.toggle('on', l==='en');
-  document.getElementById('btnVi').classList.toggle('on', l==='vi');
-  document.documentElement.lang = l;
-  try{ localStorage.setItem('mioBackupLang', l); }catch(e){}
-}
-var savedLang=null; try{ savedLang=localStorage.getItem('mioBackupLang'); }catch(e){}
-setLang(savedLang==='vi' ? 'vi' : 'en'); // EN-first: opens in English; manual toggle is remembered
-</script>
+<footer>
+<p>Independent tool, not affiliated with Suno.</p>
+<p><a href="blog.html">Blog</a>·<a href="https://diosmono555.github.io/mio-privacy/">Privacy policy</a>·<a href="https://diosmono555.github.io/mio-privacy/refund.html">Refund policy</a>·<a href="mailto:diosmono522@gmail.com">Support</a></p>
+</footer>
+</div>
 </body>
 </html>
