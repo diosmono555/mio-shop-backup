@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary">
 >
 <style>
-:root{--bg:#fff6e9;--surface:#ffffff;--text:#1d1a16;--muted:#5f5546;--accent:#c2410c;--accent2:#16a34a;--border:#f0dcbc;--shadow:0 12px 32px rgba(249,115,22,.14)}
+:root{--bg:#F7F4EF;--surface:#ffffff;--text:#101012;--muted:#5d5470;--accent:#F8441B;--accent2:#16a34a;--border:#f0dcbc;--shadow:0 12px 32px rgba(249,115,22,.14)}
 @media (prefers-color-scheme:dark){:root{--bg:#1d120b;--surface:#2e1d12;--text:#fff6e8;--muted:#ecd9bd;--accent:#ffb35c;--accent2:#7ee08a;--border:#5a3d22;--shadow:0 12px 32px rgba(255,122,60,.20)}body{background:radial-gradient(900px 420px at 50% -120px,rgba(255,154,60,.16),transparent 70%),linear-gradient(180deg,#241611,#170e09)}h1,h2,h3{color:#ffffff}a:hover{color:#ffd08a;text-decoration:underline}tbody tr:nth-child(even){background:#38251a}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px}
@@ -29,9 +29,9 @@ nav .links a:hover{color:var(--accent)}
 .hero{text-align:center;padding:56px 0 40px;background:radial-gradient(760px 340px at 50% -60px,rgba(249,115,22,.28),transparent 70%),radial-gradient(520px 260px at 85% 0,rgba(34,197,94,.18),transparent 70%)}
 .badge{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13.5px;color:var(--muted);font-weight:600}
 h1{font-size:clamp(30px,5.4vw,48px);line-height:1.15;margin:18px auto 12px;max-width:780px}
-h1 em{font-style:normal;background:linear-gradient(90deg,#ff5a3c,#ff9a3c,#f5a623);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 em{font-style:normal;background:linear-gradient(90deg,#F8441B,#ff3d7f,#4D33B7);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{color:var(--muted);font-size:18px;max-width:640px;margin:0 auto 26px}
-.btn{display:inline-block;background:linear-gradient(135deg,#ff5a3c,#ff9a3c,#ffc94d);color:#2a1503;text-decoration:none;padding:14px 26px;border-radius:12px;font-weight:700;margin:6px;min-height:48px;box-shadow:var(--shadow)}
+.btn{display:inline-block;background:linear-gradient(135deg,#F8441B,#ff3d7f,#4D33B7);color:#ffffff;text-decoration:none;padding:14px 26px;border-radius:12px;font-weight:700;margin:6px;min-height:48px;box-shadow:var(--shadow)}
 .btn:hover{filter:brightness(1.07)}
 .btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent);box-shadow:none}
 .trust{color:var(--muted);font-size:14px;margin-top:14px}
@@ -44,7 +44,7 @@ h2{font-size:27px;text-align:center;margin:48px 0 8px}
 .sub{text-align:center;color:var(--muted);margin:0 auto 8px;max-width:620px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}
 .step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center}
-.step .n{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#ff5a3c,#ff9a3c,#ffc94d);color:#2a1503;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.step .n{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#F8441B,#ff3d7f,#4D33B7);color:#ffffff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
 .step p{color:var(--muted);font-size:15px;margin:0}
 .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}
 .plan{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center}
@@ -78,12 +78,12 @@ footer a{margin:0 8px}
 
 a:hover{text-decoration:underline}tbody tr:nth-child(even){background:rgba(255,154,60,.07)}
 </style>
-</head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I download Suno songs in bulk?","acceptedAnswer":{"@type":"Answer","text":"Use Suno's official Download All ZIP, or Batch Downloader for Suno to queue MP3/WAV downloads with per-song status and automatic retry. Each song uses one download from your Suno plan allowance (Pro 20, Premier 60, Platinum 120 per month)."}},{"@type":"Question","name":"Does Batch Downloader for Suno bypass Suno download limits?","acceptedAnswer":{"@type":"Answer","text":"No. It automates Suno's official download button inside your own account, so downloads count toward your plan allowance exactly as Suno intends."}},{"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"Yes — 10 free runs built in, plus a free 1-day trial key available by messaging the Mio Automates Facebook page."}}]}</script></head>
 <body>
 <div class="wrap">
 <nav>
 <a class="logo" href="./">Batch<span>Downloader</span> for Suno</a>
-<div class="links"><a href="#features" data-vi="Suno">Suno</a><a href="muse-studio.html">Muse Studio</a><a href="#veo3">Veo 3 Flow</a><a href="#pricing" data-vi="Bảng giá">Pricing</a><a href="blog-batch-downloader-suno.html">Blog</a><a href="https://mio-extension.blogspot.com/">Shop</a> <button id="langBtn" style="background:linear-gradient(135deg,#ff5a3c,#ff9a3c,#ffc94d);color:#2a1503;border:0;border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer">Tiếng Việt</button></div>
+<div class="links"><a href="#features" data-vi="Suno">Suno</a><a href="muse-studio.html">Muse Studio</a><a href="#veo3">Veo 3 Flow</a><a href="#pricing" data-vi="Bảng giá">Pricing</a><a href="blog-batch-downloader-suno.html">Blog</a><a href="https://mio-extension.blogspot.com/">Shop</a> <button id="langBtn" style="background:linear-gradient(135deg,#F8441B,#ff3d7f,#4D33B7);color:#ffffff;border:0;border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer">Tiếng Việt</button></div>
 </nav>
 
 <section class="hero">
@@ -125,7 +125,7 @@ a:hover{text-decoration:underline}tbody tr:nth-child(even){background:rgba(255,1
 <h2 id="how" data-vi="Cách sử dụng">How it works</h2>
 <p class="sub" data-vi="Từ cài đặt đến mẻ đầu tiên chỉ 3 bước.">From install to a finished batch in three steps.</p>
 <div class="steps">
-<div class="step"><div class="n">1</div><strong data-vi="Cài extension">Install the extension</strong><p data-vi="Thêm từ <a href="https://chromewebstore.google.com/detail/batch-downloader-for-suno/hdfljcoflmpbhheahimbcgmfkojhhbfc">Chrome Web Store</a> — bản Edge và Firefox đang chờ duyệt.">Add it from the <a href="https://chromewebstore.google.com/detail/batch-downloader-for-suno/hdfljcoflmpbhheahimbcgmfkojhhbfc">Chrome Web Store</a> — Edge and Firefox versions are in review.</p></div>
+<div class="step"><div class="n">1</div><strong data-vi="Cài extension">Install the extension</strong><p data-vi="Thêm từ <a href="https://chromewebstore.google.com/detail/batch-downloader-for-suno/hdfljcoflmpbhheahimbcgmfkojhhbfc">Chrome Web Store</a> — bản <a href="https://addons.mozilla.org/en-US/firefox/addon/batch-downloader-for-suno/">Firefox</a> đã có trên Firefox Add-ons, bản Edge đang chờ duyệt.">Add it from the <a href="https://chromewebstore.google.com/detail/batch-downloader-for-suno/hdfljcoflmpbhheahimbcgmfkojhhbfc">Chrome Web Store</a> — the <a href="https://addons.mozilla.org/en-US/firefox/addon/batch-downloader-for-suno/">Firefox</a> version is live on Firefox Add-ons, Edge is in review.</p></div>
 <div class="step"><div class="n">2</div><strong data-vi="Mở Suno & đăng nhập">Open Suno & sign in</strong><p data-vi="Panel hiện trên suno.com, kết nối với thư viện của chính bạn.">The panel appears on suno.com, connected to your own library.</p></div>
 <div class="step"><div class="n">3</div><strong data-vi="Xếp hàng & bấm chạy">Queue & press start</strong><p data-vi="Chọn bài để tải hoặc prompt để tạo — rồi xem từng bài hoàn thành.">Pick songs to download or prompts to create — then watch each one finish.</p></div>
 </div>
@@ -181,5 +181,5 @@ var vi=false;var btn=document.getElementById('langBtn');
 document.querySelectorAll('[data-vi]').forEach(function(el){el.dataset.en=el.innerHTML;});
 btn.addEventListener('click',function(){vi=!vi;document.querySelectorAll('[data-vi]').forEach(function(el){el.innerHTML=vi?el.dataset.vi:el.dataset.en;});btn.textContent=vi?'English':'Tiếng Việt';document.documentElement.lang=vi?'vi':'en';});
 </script>
-</body>
+<section class="wrap" style="padding:26px 18px"><div class="card" style="text-align:center;background:linear-gradient(135deg,rgba(248,68,27,.10),rgba(255,61,127,.10),rgba(77,51,183,.10))"><h2 data-vi="Dùng thử miễn phí 1 ngày">Try it free for 1 day</h2><p data-vi="Nhắn tin cho trang Mio Automates để nhận key dùng thử 1 ngày — mỗi người 1 key, hệ thống gửi key qua email của bạn.">Message the Mio Automates page to get a free 1-day trial key — one key per person, delivered to your email.</p><a class="btn" href="https://www.facebook.com/profile.php?id=61597252742316" data-vi="Nhận key dùng thử 1 ngày">Get my 1-day trial key</a><p class="trust" data-vi="Hoặc dùng 10 lượt chạy miễn phí ngay trong extension, không cần key.">Or use the built-in 10 free runs — no key needed.</p></div></section></body>
 </html>

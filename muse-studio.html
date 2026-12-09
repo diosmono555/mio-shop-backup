@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muse Studio — Tự động hóa tạo ảnh, video & affiliate trên Muse.ai</title>
-<meta name="description" content="Extension tạo ảnh/video hàng loạt, làm phim StoryBox 4 bước, lấy sản phẩm affiliate 5 sàn và xuất caption song ngữ ngay trên Muse.ai."
+<title>Muse Studio — Automate AI Images, Videos & Affiliate Content on Muse.ai</title>
+<meta name="description" content="Muse Studio automates batch AI image and video creation, StoryBox 4-step films, affiliate product research across 5 marketplaces and bilingual captions — right inside Muse.ai. By Mio Automates."
 <link rel="canonical" href="https://diosmono555.github.io/mio-shop-backup/muse-studio.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muse Studio — Tự động hóa tạo ảnh, video & affiliate trên Muse.ai">
-<meta property="og:description" content="Extension tạo ảnh/video hàng loạt, làm phim StoryBox 4 bước, lấy sản phẩm affiliate 5 sàn và xuất caption song ngữ ngay trên Muse.ai.">
+<meta property="og:description" content="Muse Studio automates batch AI image and video creation, StoryBox 4-step films, affiliate product research across 5 marketplaces and bilingual captions — right inside Muse.ai. By Mio Automates.">
 <meta property="og:url" content="https://diosmono555.github.io/mio-shop-backup/muse-studio.html">
 <meta property="og:site_name" content="Mio Automates">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 >
 <style>
-:root{--bg:#fff6e9;--surface:#ffffff;--text:#1d1a16;--muted:#5f5546;--accent:#c2410c;--border:#f0dcbc;--shadow:0 12px 32px rgba(249,115,22,.14)}
+:root{--bg:#F7F4EF;--surface:#ffffff;--text:#101012;--muted:#5d5470;--accent:#F8441B;--border:#f0dcbc;--shadow:0 12px 32px rgba(249,115,22,.14)}
 @media (prefers-color-scheme:dark){:root{--bg:#1d120b;--surface:#2e1d12;--text:#fff6e8;--muted:#ecd9bd;--accent:#ffb35c;--border:#5a3d22;--shadow:0 12px 32px rgba(255,122,60,.20)}body{background:radial-gradient(900px 420px at 50% -120px,rgba(255,154,60,.16),transparent 70%),linear-gradient(180deg,#241611,#170e09)}h1,h2,h3{color:#ffffff}a:hover{color:#ffd08a;text-decoration:underline}tbody tr:nth-child(even){background:#38251a}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px}
@@ -23,14 +23,14 @@ a{color:var(--accent)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
 .logo{font-weight:800;font-size:19px;color:var(--text);text-decoration:none}
-.logo span{background:linear-gradient(90deg,#ff5a3c,#ff9a3c,#f5a623);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo span{background:linear-gradient(90deg,#F8441B,#ff3d7f,#4D33B7);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav .links a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
 .hero{text-align:center;padding:56px 0 40px;background:radial-gradient(760px 340px at 50% -60px,rgba(249,115,22,.28),transparent 70%),radial-gradient(520px 260px at 85% 0,rgba(34,197,94,.18),transparent 70%)}
 .badge{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13.5px;color:var(--muted);font-weight:600}
 h1{font-size:clamp(29px,5.2vw,46px);line-height:1.18;margin:18px auto 12px;max-width:800px}
-h1 em{font-style:normal;background:linear-gradient(90deg,#ff5a3c,#ff9a3c,#f5a623);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 em{font-style:normal;background:linear-gradient(90deg,#F8441B,#ff3d7f,#4D33B7);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{color:var(--muted);font-size:18px;max-width:660px;margin:0 auto 26px}
-.btn{display:inline-block;background:linear-gradient(135deg,#ff5a3c,#ff9a3c,#ffc94d);color:#2a1503;text-decoration:none;padding:14px 26px;border-radius:12px;font-weight:700;margin:6px;min-height:48px;box-shadow:var(--shadow)}
+.btn{display:inline-block;background:linear-gradient(135deg,#F8441B,#ff3d7f,#4D33B7);color:#ffffff;text-decoration:none;padding:14px 26px;border-radius:12px;font-weight:700;margin:6px;min-height:48px;box-shadow:var(--shadow)}
 .btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent);box-shadow:none}
 .trust{color:var(--muted);font-size:14px;margin-top:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:34px 0}
@@ -42,14 +42,14 @@ h2{font-size:27px;text-align:center;margin:48px 0 8px}
 .sub{text-align:center;color:var(--muted);margin:0 auto 8px;max-width:640px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}
 .step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center}
-.step .n{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#ff5a3c,#ff9a3c,#ffc94d);color:#2a1503;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.step .n{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#F8441B,#ff3d7f,#4D33B7);color:#ffffff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
 .step p{color:var(--muted);font-size:15px;margin:0}
 .cta{text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:36px 22px;margin:44px 0;box-shadow:var(--shadow)}
 footer{border-top:1px solid var(--border);padding:26px 0 40px;color:var(--muted);font-size:14px;text-align:center}
 footer a{margin:0 8px}
 a:hover{text-decoration:underline}tbody tr:nth-child(even){background:rgba(255,154,60,.07)}
 </style>
-</head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Muse Studio?","acceptedAnswer":{"@type":"Answer","text":"Muse Studio is a browser extension by Mio Automates that automates batch AI image and video creation, StoryBox films and affiliate content workflows inside Muse.ai."}},{"@type":"Question","name":"How do I try Muse Studio?","acceptedAnswer":{"@type":"Answer","text":"Message the Mio Automates Facebook page for a free 1-day trial key, or start with the built-in free runs."}}]}</script></head>
 <body>
 <div class="wrap">
 <nav>
@@ -99,5 +99,5 @@ a:hover{text-decoration:underline}tbody tr:nth-child(even){background:rgba(255,1
 </div></section>
 <footer><p>Batch Downloader for Suno là công cụ độc lập của Mio Automates, không liên kết với Suno. Tiện ích chỉ thao tác trong tài khoản Suno của chính bạn; mỗi lượt tải vẫn tính vào hạn mức gói Suno của bạn.</p><p><a href="https://mio-extension.blogspot.com/">Shop Mio Extension</a> · <a href="https://www.facebook.com/profile.php?id=61597252742316">Fanpage hỗ trợ</a> · <a href="https://t.me/Diosmmo">Telegram</a> · <a href="https://diosmono555.github.io/mio-privacy/">Chính sách riêng tư</a> · <a href="https://diosmono555.github.io/mio-privacy/refund.html">Hoàn tiền</a></p></footer>
 </div>
-</body>
+<section class="wrap" style="padding:26px 18px"><div class="card"><h2>Explore the Mio Automates house</h2><p>One brand, a full toolbox for creators:</p><ul><li><a href="index.html">Batch Downloader for Suno</a> — bulk MP3/WAV downloads with queue + auto-retry</li><li><a href="how-to-download-from-suno.html">How to download songs from Suno</a> (guide)</li><li><a href="suno-download-limit-2026.html">Suno download limits explained</a></li><li><a href="blog.html">All guides &amp; blog</a></li><li><a href="https://mio-extension.blogspot.com/">Mio shop — plans &amp; license keys</a></li><li><a href="https://www.youtube.com/@MioAutomates">Mio Automates on YouTube</a></li></ul><p>Message the <a href="https://www.facebook.com/profile.php?id=61597252742316">Mio Automates Facebook page</a> for a free 1-day trial key.</p></div></section></body>
 </html>
