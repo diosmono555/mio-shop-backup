@@ -1,0 +1,28 @@
+name: Validate runtime config
+on:
+  push:
+    paths:
+      - muse-runtime-config.json
+      - .github/workflows/validate-runtime-config.yml
+  pull_request:
+    paths:
+      - muse-runtime-config.json
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON, required fields, no secrets
+        run: |
+          node -e "
+          const fs=require('fs');
+          const raw=fs.readFileSync('muse-runtime-config.json','utf8');
+          const cfg=JSON.parse(raw);
+          const req=['schemaVersion','configVersion','updatedAt','ttlMinutes','minSupportedExtVersion','bannerNotice','killSwitches','strategies','timeoutsSec','locatorsOverride','affiliateOverrides','backupLicenseApiUrls'];
+          for(const k of req){ if(!(k in cfg)) throw new Error('Missing field: '+k); }
+          const allowed=['composerRoot','composer','lexicalEditor','negativeComposer','sendButton','stopButton','hydration','passwordInput','submitButton','assistantBubble','chatBubble','threadRow','attachment','attachmentImage','fileInput','attachButton','videoElement','videoLink','uploadPreview','composerPlaceholder'];
+          for(const k of Object.keys(cfg.locatorsOverride||{})){ if(!allowed.includes(k)) throw new Error('Invalid locator key: '+k); }
+          const secretPattern=/(AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----|eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,})/;
+          if(secretPattern.test(raw)) throw new Error('Secret-like value detected');
+          console.log('Runtime config OK', cfg.configVersion);
+          "
