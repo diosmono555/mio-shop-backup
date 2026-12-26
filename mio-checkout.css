@@ -1,0 +1,5 @@
+/* Mio Automates Freemius checkout branding */
+body{background:#0b1226!important}
+button,[type=submit]{background:linear-gradient(135deg,#0ea5a4,#f59e0b)!important;border-color:#0ea5a4!important;color:#fff!important}
+a{color:#0ea5a4!important}
+input:focus,select:focus{border-color:#0ea5a4!important;box-shadow:0 0 0 3px rgba(14,165,164,.25)!important}
